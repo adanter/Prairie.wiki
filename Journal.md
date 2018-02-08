@@ -1,5 +1,3 @@
-# Journal
-
 ## What it looks like:
 
 
