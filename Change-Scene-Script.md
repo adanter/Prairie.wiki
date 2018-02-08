@@ -8,5 +8,5 @@ Then, the name of the scene that the developer wishes to change to should be inp
 
 Then, go to File < Build Settings and add the desired scenes to the scene list.
 
-#Example
+# Example
 Imagine the player is inside a house, then walks to the door, clicks on it and moves to the new scene.
