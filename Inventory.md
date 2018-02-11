@@ -7,8 +7,6 @@
 
 <img src="https://thumbs.gfycat.com/CheapGiddyGecko-size_restricted.gif" width="400" height="400">
 
-<img src="https://gfycat.com/CheapGiddyGecko" alt="alt text" width="200" height="200">
-
 
 ## 'Carry' Inventory
 
