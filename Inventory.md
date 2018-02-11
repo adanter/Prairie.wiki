@@ -3,7 +3,7 @@
 ## Classical Inventory
 
 ### How to add items for the classical Inventory
-![alt](https://i.imgur.com/c0IA2I9.gifv)
+[![](https://thumbs.gfycat.com/BelovedShamelessEelelephant-size_restricted.gif)](https://gfycat.com/BelovedShamelessEelelephant)
 
 ## 'Carry' Inventory
 
