@@ -3,7 +3,7 @@ Variable is designed to enable story maker to keep track a certain aspect of the
 
 # The syntax
 Assignment: (($var:value))
-Condition: ((if $var=value [[platform]]))
+Condition: ((if $var=value \[\[platform\]\]))
 
 # Example
 ![](http://twinery.org/2/#!/stories/46ed6213-81fb-41ee-9493-65376fa5c752)
