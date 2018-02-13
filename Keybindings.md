@@ -12,3 +12,6 @@ The game will pause and the **start menu** will appear. Pressed again, the game 
 
 ## j
 The game will pause and the **Journal** will appear. Pressed again, the game will resume and the **Journal** will disappear.
+
+## q
+Exit an annotation.
