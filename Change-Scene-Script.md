@@ -9,6 +9,9 @@ Then, go to File < Build Settings and add the desired scenes to the scene list.
 <img src="https://thumbs.gfycat.com/HonestWeeklyJenny-size_restricted.gif" width="600" height="400">
 
 ## Example
+
+Here is an example of a scene change. Note, there will be a moment of loading time.
+
 <img src="https://thumbs.gfycat.com/BothSlightEmeraldtreeskink-size_restricted.gif" width="600" height="400">
 
-A more realistic example would be that the player is inside a house, then walks to the door, clicks on it and moves to the new scene.
+A more realistic example would be that the player is inside a house, then walks to the door, clicks on it and moves to the new scene representing the outside.
