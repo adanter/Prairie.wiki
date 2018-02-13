@@ -1,4 +1,4 @@
-#What is it?
+# What is it?
 The start menu is a simple implementation of the classic start menu seen in pretty much every game ever. This menu will pause the game, allow players to resume, quit, see the keybindings, and hide certain UI elements.
 
 # Capabilities
