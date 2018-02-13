@@ -18,5 +18,5 @@ Exit an annotation.
 
 ## c
 Change twine story view
-#### tab
+## tab
 Change story in single story view mode.
