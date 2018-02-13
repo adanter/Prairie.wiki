@@ -15,7 +15,7 @@ The inventory comes with the Prairie Player! However, to add objects that can be
 ## 'Carry' Inventory
 The Carry Inventory is our second type of inventory system. This allows the player to carry objects in front of them, similar to how 'Minecraft' or other games have objects that float in front to simulate carrying.
 
-<img src="https://gfycat.com/AccurateSlushyGuillemot-size_restricted.gif" width="400" height="400">
+<img src="https://thumbs.gfycat.com/AccurateSlushyGuillemot-size_restricted.gif" width="400" height="400">
 
 ### How to add items
 To add objects that can be carried, the developer must attach the carry script component to the desired object. Be careful with this, because this can be attached to anything, including the ground. TIP: if you wish your object to not just hang in the air where placed, we recommend you attach a rigidbody component to the object of choice. This will ensure that the object is affected by gravity.
