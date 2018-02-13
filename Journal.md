@@ -3,8 +3,7 @@ The journal is an extension of the annotation system. The journal is a collectio
 
 ## What it looks like:
 
-
-https://gfycat.com/MadeupRespectfulBeetle
+<img src="https://thumbs.gfycat.com/MadeupRespectfulBeetle-size_restricted.gif" width="600" height="400">
 
 ## How to add Journal Entries to your game
 To add Journal Entries to the game, create an annotation and make sure the 'Add to journal' checkbox is selected. For an overview on what annotations are click [here](https://github.com/mjavaly/Prairie/wiki/Annotations-Overview) and for information on adding information click [here](https://github.com/mjavaly/Prairie/wiki/Adding-Annotations)
