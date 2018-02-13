@@ -5,7 +5,7 @@ The inventory system allows players to interact with the world and its objects b
 ## Classical Inventory
 The Classical Inventory is the inventory system often seen in many role playing games. The player will walk up to an object, select it, and the object is put away into the 'backpack'. The player can then reselect objects from the inventory to drop them in the world. 
 
-<img src="https://thumbs.gfycat.com/AgonizingUglyAstarte-size_restricted.gif" width="700" height="400">
+<img src="https://thumbs.gfycat.com/AgonizingUglyAstarte-size_restricted.gif" width="600" height="400">
 
 ### How to add items for the classical Inventory
 The inventory comes with the Prairie Player! However, to add objects that can be added to the inventory, the developer must attach the InventoryInteraction script component to the desired object. Be careful with this, because this can be attached to anything, including the ground. 
