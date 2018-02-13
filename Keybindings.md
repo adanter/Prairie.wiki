@@ -15,3 +15,8 @@ The game will pause and the **Journal** will appear. Pressed again, the game wil
 
 ## q
 Exit an annotation.
+
+## c
+Change twine story view
+#### tab
+Change story in single story view mode.
