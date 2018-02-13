@@ -1,4 +1,4 @@
-# What is it?
+## What is it?
 
 The inventory system allows players to interact with the world and its objects by picking them up, putting them away, or dropping them. This is meant to add a level of realism to the experience. We have provided two different inventory systems:
 
