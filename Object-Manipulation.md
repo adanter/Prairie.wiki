@@ -10,7 +10,7 @@ When the object with the script is interacted with (left-clicked on), it toggles
 
 <img src="https://thumbs.gfycat.com/RegalGiganticGourami-size_restricted.gif" width="600" height="400">
 
-![](https://imgur.com/a/ZEHEA.png)
+![](https://i.imgur.com/4RqDNSm.png)
 
 ### Toggle Rotate
 
