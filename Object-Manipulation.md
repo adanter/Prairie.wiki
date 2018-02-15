@@ -10,6 +10,9 @@ When the object with the script is interacted with (left-clicked on), it toggles
 
 <img src="https://thumbs.gfycat.com/RegalGiganticGourami-size_restricted.gif" width="600" height="400">
 
+<img src="https://imgur.com/a/ZEHEA" width="600" height="400">
+
+
 ### Toggle Rotate
 
 When the object with the script is interacted with (left-clicked on), it rotates all objects in the target list by the set amount (in degrees). Rotation amount set in editor.
