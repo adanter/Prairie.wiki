@@ -12,6 +12,8 @@ When the object with the script is interacted with (left-clicked on), it toggles
 
 When the object with the script is interacted with (left-clicked on), it rotates all objects in the target list by the set amount (in degrees). Rotation amount set in editor.
 
+<img src="https://thumbs.gfycat.com/PitifulSelfishAnura-size_restricted.gif" width="600" height="400">
+
 ### Toggle Transform
 
 When the object with the script is interacted with (left-clicked on), it transforms all objects in the target list by the set amount (in degrees). The transformation amount set in editor.
