@@ -5,7 +5,7 @@ The prairie player will attempt to **Carry** the object, which will only work if
 The prairie player will attempt to **store the object in the inventory**, which will only work if the inventoryinteraction script is attached.
 
 ## i
-The game will pause and the mouse will be freed to interact with the **Inventory**.
+The game will pause and the mouse will be freed to interact with the **Inventory** or the **Area Annotation**.
 
 ## esc
 The game will pause and the **start menu** will appear. Pressed again, the game will resume and the **start menu** will disappear.
