@@ -10,5 +10,5 @@ This is where we check to see what the value is, and act according to what the v
 ## Example
 Assignment: '(($happy:false))'
 Condition: 
-'((if $happy=true [[happy platform]]))'
-'((if $happy=false [[sad platform]]))'
+'((if $happy=true '[[happy platform]]'))'
+'((if $happy=false '[[sad platform]]'))'
