@@ -1,5 +1,5 @@
 ## What is it?
-The journal is an extension of the annotation system. The journal is a collection of previously seen annotations (or those a developer might want to add) so that the player can refer back to them and revisit the information if they so desire. The journal can be accessed with **j**.
+The journal is an extension of the annotation system. The journal is a collection of previously seen annotations (or those a developer might want to add) so that the player can refer back to them and revisit the information if they so desire. The journal can be accessed in game with **j**.
 
 ## What it looks like:
 
