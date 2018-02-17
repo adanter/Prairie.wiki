@@ -1,3 +1,6 @@
+## About
+These are the in-game keybindings for prairie. These are hard coded values and cannot be changed.
+
 ## e
 The prairie player will attempt to **Carry** the object, which will only work if the carry script is attached.
 
