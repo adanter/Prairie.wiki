@@ -1,6 +1,6 @@
 ## What is it?
 
-This is a set of scripts created to help enable more interesting storytelling by allowing the player to interact and create changes within the game world itself. The options include creating or disabling objects, rotating objects, or moving objects. These can all be triggered in-game by left clicking.
+This is a set of scripts created to help enable more interesting storytelling by allowing the player to interact and create changes within the game world itself. The options include creating or disabling objects, rotating objects, or moving objects. These can all be triggered in-game by left clicking. Note, if you would like to have one object make two different things enable, rotate, or transform by different amounts, you can attach two or more of these scripts targeting different objects.
 
 ## Scripts:
 
