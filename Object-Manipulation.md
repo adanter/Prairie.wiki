@@ -20,7 +20,9 @@ When the object with the script is interacted with (left-clicked on), it rotates
 
 ### Toggle Transform
 
-When the object with the script is interacted with (left-clicked on), it transforms all objects in the target list by the set amount (in degrees). The transformation amount set in editor.
+When the object with the script is interacted with (left-clicked on), it transforms all objects in the target list by the set amount (in degrees). The transformation amount set in editor in terms of meters.
+
+<img src="https://thumbs.gfycat.com/VagueUnnaturalBassethound-size_restricted.gif" width="600" height="400">
 
 ## Toggling options:
 
