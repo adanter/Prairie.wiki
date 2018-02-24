@@ -20,6 +20,8 @@ The game will pause and the **Journal** will appear. Pressed again, the game wil
 Exit an annotation.
 
 ## c
-Change twine story view
+Change twine story view mode.
 ## tab
 Change story in single story view mode.
+## m
+Minimize or un-minimize the twine story view.
