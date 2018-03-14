@@ -6,7 +6,7 @@ This is a set of scripts created to help enable more interesting storytelling by
 
 ### Toggle Enable
 
-When the object with the script is interacted with (left-clicked on), it toggles the enable property of the object or objects in the target list. This will remove the object from the scene for most intents and purposes, or add it back if it is currently missing. 
+When the object with the script is interacted with (left-clicked on), it toggles the enable property of the object or objects in the target list. This will disable the object in the scene, or add it back if it is currently disabled. Disabling an object removes its physical presence from the scene without deleting it. The object's properties can still be changed while disabled, but the player cannot see these changes and will be unable to interact with the disabled object directly.
 
 <img src="https://thumbs.gfycat.com/RegalGiganticGourami-size_restricted.gif" width="600" height="400">
 
@@ -26,4 +26,4 @@ When the object with the script is interacted with (left-clicked on), it transfo
 
 ## Toggling options:
 
-There is another option for activating these scripts other than interacting directly with the object. These scripts can be activated through the twine story, and this setting can be set in the twine node object menu. 
+There is another option for activating these scripts other than interacting directly with the object. These scripts can be activated through the Twine story, and the specifics can be set in the Twine node object menu, within the Twine story object. A Twine node can access all of the object manipulation functions detailed above, and a Twine node's object manipulation functions are called when that node is activated in the story.
